@@ -2761,4 +2761,60 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   [data-theme="ivory"] .hero-eyebrow { color: #fffaf0; }
   [data-theme="ivory"] .hero-title-accent { color: #e3c99f; }
   [data-theme="ivory"] .hero-eyebrow-line { background: #e3c99f; }
+  [data-theme="ivory"] .hero-actions .btn:not(.btn--accent) {
+    color: #fffaf0;
+    border-color: rgba(255,250,240,.75);
+  }
+}
+
+/* Mobile polish: strong image contrast, tappable route cards and no sticky hover states. */
+@media (max-width: 700px) {
+  [data-theme="ivory"] .hero-shade {
+    background: linear-gradient(180deg, rgba(9,9,8,.22) 0%, rgba(9,9,8,.36) 43%, rgba(9,9,8,.84) 100%);
+  }
+}
+.location-map-link {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: .8rem;
+  min-height: 88px;
+  margin: .25rem 0 1.25rem;
+  padding: .75rem .9rem;
+  color: var(--fg);
+  background: linear-gradient(115deg, var(--bg-card), var(--bg-elevated));
+  border: 1px solid var(--line);
+  text-decoration: none;
+  transition: border-color .2s ease, transform .2s ease;
+}
+.location-map-index {
+  grid-column: 1 / -1;
+  color: var(--mute);
+  font: 700 .5rem/1.3 "DM Sans", sans-serif;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.location-map-pin {
+  width: 2.45rem;
+  height: 2.45rem;
+  padding: .42rem;
+  grid-column: 1;
+  color: var(--accent);
+  border: 1px solid var(--line-soft);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.location-map-copy { display: flex; flex-direction: column; gap: .22rem; min-width: 0; }
+.location-map-copy strong { font: 700 .62rem/1.35 "DM Sans", sans-serif; letter-spacing: .12em; }
+.location-map-copy small { color: var(--mute); font-size: .65rem; }
+.location-map-arrow { color: var(--accent); font-size: 1rem; }
+.location-map-link:hover, .location-map-link:focus-visible { border-color: var(--accent); }
+.location-map-link:hover { transform: translateY(-2px); }
+.location-actions:has(.location-instagram:only-child) { justify-content: flex-start; }
+@media (hover: none), (pointer: coarse) {
+  .theme-toggle:hover { border-color: var(--line-soft); transform: none; }
+  .location-map-link:hover { transform: none; }
 }
