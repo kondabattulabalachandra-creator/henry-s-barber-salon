@@ -2706,7 +2706,7 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
 }
 
 /* Premium, welcoming unisex salon palette and founder editorial */
-:root, [data-theme="ivory"] {
+[data-theme="ivory"] {
   --bg: #F5F1E8;
   --bg-surface: #EEE7DB;
   --bg-elevated: #DFD3C1;
@@ -2746,3 +2746,19 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
 .founder-photo-note { margin-top:1.3rem; font:600 .62rem/1.8 var(--font-body); letter-spacing:.22em; }
 @media(max-width:800px) { .founder-grid { grid-template-columns:1fr; gap:2.5rem; } .founder-portrait { min-height:480px; order:-1; } }
 @media(max-width:520px) { .founder-portrait { min-height:390px; } .founder-instagram { flex-wrap:wrap; } }
+
+/* Full-bleed hero image; preserve the reception mark in portrait framing. */
+.hero-poster { object-fit: cover; object-position: right center; transform: scale(1.02); }
+.hero-poster.visible { transform: scale(1.06) translate3d(0, var(--hero-parallax, 0px), 0); }
+@media (max-width: 700px) {
+  .hero-video-wrap { inset: 0; height: 100%; }
+  .hero-poster { object-fit: cover; object-position: right center; transform: scale(1.02); }
+  .hero-poster.visible { transform: scale(1.06); }
+  .hero-shade { background: linear-gradient(180deg, rgba(9,9,8,.20) 0%, rgba(9,9,8,.32) 43%, rgba(9,9,8,.82) 100%); }
+  .hero-copy { top: auto; bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px)); }
+  [data-theme="ivory"] .hero h1,
+  [data-theme="ivory"] .hero-intro,
+  [data-theme="ivory"] .hero-eyebrow { color: #fffaf0; }
+  [data-theme="ivory"] .hero-title-accent { color: #e3c99f; }
+  [data-theme="ivory"] .hero-eyebrow-line { background: #e3c99f; }
+}
