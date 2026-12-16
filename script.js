@@ -58,7 +58,7 @@
 
   function initTheme() {
     const stored = getStoredTheme();
-    applyTheme(stored === "ivory" ? "ivory" : "obsidian");
+    applyTheme(stored === "obsidian" ? "obsidian" : "ivory");
   }
 
   if (themeToggle) {
