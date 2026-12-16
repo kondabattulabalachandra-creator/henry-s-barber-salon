@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10100f">
+  <title>Henry's Barber — A sharper kind of self-expression</title>
+
+  <!-- Applied before paint: prevents a flash of the wrong theme and keeps
+       content visible if any script fails. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        root.setAttribute(
+          "data-theme",
+          localStorage.getItem("hb-theme-v3") === "ivory" ? "ivory" : "obsidian"
+        );
+      } catch (e) {
+        root.setAttribute("data-theme", "obsidian");
+      }
+      window.addEventListener("error", function () {
+        root.classList.remove("js");
+      });
+    })();
+  </script>
+  <noscript>
+    <style>
+      #preloader { display: none; }
+      .reveal { opacity: 1; transform: none; }
+    </style>
+  </noscript>
+
+  <link rel="icon" type="image/webp" href="assets/favicon.webp" sizes="128x128">
+  <link rel="icon" type="image/png" href="assets/favicon.png" sizes="128x128">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <img class="preloader-logo" src="assets/logo-mark-black.webp" alt="Henry's Barber HB monogram">
+      <div class="preloader-text">Henry's Barber</div>
+      <div class="preloader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand-lockup" href="#top" aria-label="Henry's Barber home">
+        <img class="brand-mark" src="assets/logo-mark-black.webp" alt="">
+        <span class="brand-wordmark">Henry's Barber<small>Unisex Salon</small></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#top">HOME</a>
+        <a href="#services">SERVICES</a>
+        <a href="#womens-feature">LADIES</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#locations">LOCATIONS</a>
+        <a href="#about">ABOUT</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="theme-toggle" role="switch" aria-checked="false" aria-label="Switch to light theme">
+          <span class="sun">☀</span>
+          <span class="moon">☾</span>
+        </button>
+        <a class="nav-cta" href="#contact">BOOK YOUR EXPERIENCE <span>↗</span></a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav panel -->
+  <nav class="mobile-nav-panel" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true" inert>
+    <a href="#top">HOME</a>
+    <a href="#services">SERVICES</a>
+    <a href="#womens-feature">LADIES</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#locations">LOCATIONS</a>
+    <a href="#about">ABOUT</a>
+    <a class="nav-cta" href="#contact">BOOK YOUR EXPERIENCE <span>↗</span></a>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-video-wrap">
+        <img class="hero-poster" id="hero-poster" src="assets/hsr-salon-reception.webp" alt="Henry's Barber HSR Layout reception with the Henry's Barber wall logo visible" width="1280" height="720" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-glow"></div>
+
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-line"></span>
+          HENRY'S BARBER · UNISEX SALON
+        </div>
+        <h1 id="hero-title">A GOOD LOOK.<br>CHANGES<br><span class="hero-title-accent">EVERYTHING.</span></h1>
+        <p class="hero-intro">Come in for a considered cut, confident colour or a moment to reset. We'll take it from there.</p>
+        <div class="hero-actions">
+          <a class="btn btn--accent" href="#contact">BOOK YOUR VISIT <span>↗</span></a>
+          <a class="btn" href="#locations">DISCOVER OUR SALONS <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        SCROLL TO EXPLORE
+      </div>
+      <aside class="hero-edition" aria-label="Henry's Barber locations">
+        <span>THE HENRY'S EDIT</span>
+        <strong>04 <i>/</i> 02</strong>
+        <small>SALONS <i>·</i> CITIES</small>
+      </aside>
+    </section>
+
+    <!-- BRAND INTRODUCTION -->
+    <section class="brand-intro section" id="experience">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-copy reveal">
+            <div class="small-label">THE HENRY'S EXPERIENCE</div>
+            <h2>MORE THAN A SALON.<br><span class="serif">IT'S A FEELING.</span></h2>
+            <p class="intro-lead">Every individual has a style of their own.</p>
+            <p>At Henry's Barber, we bring that individuality to life through professional grooming, contemporary beauty services and experiences designed around you.</p>
+            <p>From the first consultation to the final finish, every visit is an opportunity to feel more like yourself.</p>
+            <a class="btn btn--ghost" href="#services">DISCOVER OUR SERVICES <span>↗</span></a>
+          </div>
+
+          <div class="intro-visual reveal reveal-delay-1">
+            <div class="intro-image">
+              <img src="assets/hsr-salon-detail-03.webp" alt="Henry's Barber HSR Layout lounge and reception" width="1270" height="714" loading="lazy" decoding="async">
+              <div class="intro-side-caption">THE SPACE DESIGNED FOR YOUR NEXT LOOK</div>
+            </div>
+            <figure class="intro-detail-photo">
+              <img src="assets/hsr-salon-interior.webp" alt="A second view inside Henry's Barber HSR Layout, including the child-friendly styling chair" width="1275" height="717" loading="lazy" decoding="async">
+              <figcaption>HSR LAYOUT <span>·</span> BENGALURU</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="community section" id="community">
+      <div class="container">
+        <div class="community-grid">
+          <div class="community-copy reveal">
+            <div class="section-kicker">
+              <span class="number">01</span>
+              <span class="kicker-rule"></span>
+              <span class="label">THE COMMUNITY</span>
+            </div>
+            <h2 class="section-title">GOOD HANDS.<br><span class="serif">GREAT FEELING.</span></h2>
+            <p class="section-description">Every appointment starts with listening. Our barbers and beauty professionals bring considered technique, a steady hand and a personal eye to the chair.</p>
+          </div>
+
+          <figure class="community-craft reveal reveal-delay-1">
+            <img src="assets/service-hair.webp" alt="A Henry's Barber stylist shaping a client's look" width="720" height="480" loading="lazy" decoding="async">
+            <figcaption><span>THE ARTISANS</span><b>Technique, instinct<br>&amp; a personal touch.</b></figcaption>
+          </figure>
+
+          <div class="community-proof reveal reveal-delay-2" aria-label="What clients mention in Google reviews">
+            <span class="proof-intro">FROM GOOGLE PROFILE &amp; REVIEW NOTES</span>
+            <article class="proof-point">
+              <span class="proof-index">01</span>
+              <div>
+                <h3>They listen first</h3>
+                <p>Clients mention stylists taking time to understand the look they want.</p>
+              </div>
+            </article>
+            <article class="proof-point">
+              <span class="proof-index">02</span>
+              <div>
+                <h3>Clean, calm surroundings</h3>
+                <p>HSR Layout reviewers call out the salon’s clean, relaxing atmosphere.</p>
+              </div>
+            </article>
+            <article class="proof-point">
+              <span class="proof-index">03</span>
+              <div>
+                <h3>Hair &amp; skin care</h3>
+                <p>The Hafeezpet profile covers services for both hair and skin.</p>
+              </div>
+            </article>
+            <div class="proof-source"><a href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Unisex%20Salon%20HSR%20Layout%20Bengaluru" target="_blank" rel="noopener">HSR Layout reviews ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Hafeezpet%20Hyderabad" target="_blank" rel="noopener">Hafeezpet profile ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="number">02</span>
+            <span class="kicker-rule"></span>
+            <span class="label">THE CRAFT</span>
+          </div>
+          <h2 class="section-title">THE FULL RANGE.<br><span class="serif">CUT, COLOUR &amp; CARE.</span></h2>
+          <p class="section-description reveal reveal-delay-1">Haircuts and fades, beard shaping, colour, spa treatments, skin and nails — all under one roof in Hyderabad and Bengaluru.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-visual">
+              <img src="assets/service-hair.webp" alt="A stylist shaping a beard at Henry's Barber" width="720" height="480" loading="lazy" decoding="async">
+            </div>
+            <div class="service-number">01 · HAIR</div>
+            <div class="service-name">
+              <h3>Haircuts &amp; Fades</h3>
+              <p>Precision cuts, skin fades and beard shaping, finished with a wash and style.</p>
+            </div>
+            <div class="service-tags">
+              <span>Haircuts</span><span>Fades</span><span>Beard trims &amp; shaping</span><span>Wash &amp; style</span>
+            </div>
+            <a class="service-arrow" href="#contact" aria-label="Book haircuts and fades">↗</a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-visual">
+              <img src="assets/ladies/hair.webp" alt="A curling iron shaping glossy hair at Henry's Barber" width="1200" height="800" loading="lazy" decoding="async">
+            </div>
+            <div class="service-number">02 · COLOUR &amp; CARE</div>
+            <div class="service-name">
+              <h3>Colour &amp; Treatments</h3>
+              <p>Dimensional colour, layered styling and restorative spa treatments, tailored to your hair.</p>
+            </div>
+            <div class="service-tags">
+              <span>Hair colouring</span><span>Highlights</span><span>Layered styles</span><span>Spa treatments</span>
+            </div>
+            <a class="service-arrow" href="#womens-feature" aria-label="Explore colour and hair treatments">↗</a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-4">
+            <div class="service-visual">
+              <img src="assets/service-beauty.webp" alt="A wall of nail colours at Henry's Barber" width="720" height="480" loading="lazy" decoding="async">
+            </div>
+            <div class="service-number">03 · BEAUTY</div>
+            <div class="service-name">
+              <h3>Skin, Nails &amp; Bridal</h3>
+              <p>Facials, nail care and bridal makeup, with tattoo services at selected branches.</p>
+            </div>
+            <div class="service-tags">
+              <span>Skin &amp; facial care</span><span>Nail services</span><span>Bridal makeup</span><span>Tattoos</span>
+            </div>
+            <a class="service-arrow" href="#contact" aria-label="Book beauty and bridal services">↗</a>
+          </article>
+        </div>
+
+        <p class="service-disclaimer reveal reveal-delay-5">Service availability can vary by branch. Please confirm your preferred service with the salon before visiting. Prices are confirmed in-salon at the time of your appointment.</p>
+      </div>
+    </section>
+
+    <!-- THE LADIES' FLOOR -->
+    <section class="ladies section" id="womens-feature" aria-labelledby="ladies-title">
+      <div class="ladies-glow" aria-hidden="true"></div>
+      <div class="container">
+
+        <div class="ladies-head">
+          <div class="reveal">
+            <div class="section-kicker">
+              <span class="number">03</span>
+              <span class="kicker-rule"></span>
+              <span class="label">THE LADIES' FLOOR</span>
+            </div>
+            <h2 class="section-title" id="ladies-title">FOR HER.<br><span class="serif">EVERY DETAIL.</span></h2>
+          </div>
+          <div class="ladies-head-aside reveal reveal-delay-1">
+            <p>A considered beauty floor for hair, skin, nails, bridal artistry and fine-line ink — created around the way you want to feel.</p>
+            <div class="ladies-meta">
+              <span>Hyderabad · 03 salons</span>
+              <span>Bengaluru · 01 salon</span>
+              <span>By appointment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ladies-stage">
+          <div class="ladies-story reveal">
+            <span class="small-label">THE LADIES' EDIT</span>
+            <h3>Walk in.<br><span class="serif">Glow out.</span></h3>
+            <p>The ladies' floor brings hair, beauty and ink together in one calm, unhurried space. Come for a cut, stay for a facial, leave with every detail finished.</p>
+            <ul class="ladies-list">
+              <li><span>01</span> Women's cuts, colour &amp; blow-dry</li>
+              <li><span>02</span> Facials, clean-ups &amp; skin rituals</li>
+              <li><span>03</span> Manicures, pedicures &amp; nail art</li>
+              <li><span>04</span> Bridal hair, makeup &amp; occasion styling</li>
+            </ul>
+            <div class="ladies-actions">
+              <a class="btn btn--accent" href="#contact">BOOK A LADIES' CONSULTATION <span>↗</span></a>
+              <a class="ladies-text-link" href="#services">EXPLORE THE FULL MENU <span>↗</span></a>
+            </div>
+          </div>
+
+          <figure class="ladies-portrait reveal reveal-delay-2">
+            <img src="assets/ladies/ladies-hero.webp" alt="Editorial portrait of a woman with soft, voluminous waves" width="1200" height="1500" loading="lazy" decoding="async">
+            <figcaption class="ladies-plate">
+              <span>THE LADIES' FLOOR</span>
+              <strong>Hair · Skin · Nails · Bridal · Ink</strong>
+            </figcaption>
+            <div class="ladies-rating">
+              <b>4.5</b><span>★</span>
+              <small>746 Google reviews</small>
+            </div>
+          </figure>
+        </div>
+
+        <div class="suite">
+          <article class="suite-card reveal">
+            <figure class="suite-media">
+              <img src="assets/editorial-hair.webp" alt="Glossy long hair finished at Henry's Barber" width="720" height="480" loading="lazy" decoding="async">
+              <span class="suite-index">01</span>
+            </figure>
+            <div class="suite-body">
+              <span class="suite-kicker">HAIR STUDIO</span>
+              <h3>Hair &amp; Colour</h3>
+              <p>Precision layers, gloss colour and balayage, finished with a restorative wash and blow-dry.</p>
+              <ul class="suite-tags">
+                <li>Women's cuts</li><li>Global colour</li><li>Balayage</li><li>Hair spa</li>
+              </ul>
+              <a class="suite-link" href="#contact" data-service="Hair colouring">Book a hair consultation <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="suite-card reveal reveal-delay-1">
+            <figure class="suite-media">
+              <img src="assets/ladies/skin.webp" alt="A facial treatment in progress" width="1200" height="800" loading="lazy" decoding="async">
+              <span class="suite-index">02</span>
+            </figure>
+            <div class="suite-body">
+              <span class="suite-kicker">SKIN &amp; GLOW</span>
+              <h3>Skin &amp; Facials</h3>
+              <p>Deep-cleansing facials, hydration rituals and de-tan care for a calm, lit-from-within finish.</p>
+              <ul class="suite-tags">
+                <li>Facials</li><li>Clean-up</li><li>De-tan</li><li>Face massage</li>
+              </ul>
+              <a class="suite-link" href="#contact" data-service="Skin &amp; facial care">Book a skin ritual <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="suite-card reveal reveal-delay-2">
+            <figure class="suite-media">
+              <img src="assets/ladies/nails.webp" alt="Glossy black and bronze manicure" width="1200" height="800" loading="lazy" decoding="async">
+              <span class="suite-index">03</span>
+            </figure>
+            <div class="suite-body">
+              <span class="suite-kicker">HANDS &amp; FEET</span>
+              <h3>Nails &amp; Hands</h3>
+              <p>Manicures, pedicures and gel colour, with considered nail art for the finishing detail.</p>
+              <ul class="suite-tags">
+                <li>Manicure</li><li>Pedicure</li><li>Gel colour</li><li>Nail art</li>
+              </ul>
+              <a class="suite-link" href="#contact" data-service="Nail services">Book a nail appointment <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="ladies-wide">
+          <article class="suite-card suite-card--wide reveal">
+            <figure class="suite-media">
+              <img src="assets/ladies/bridal.webp" alt="Indian bride in a red silk saree and gold jewellery" width="1200" height="1500" loading="lazy" decoding="async">
+              <span class="suite-index">04</span>
+            </figure>
+            <div class="suite-body">
+              <span class="suite-kicker">THE BRIDAL SUITE</span>
+              <h3>Bridal &amp; Occasion</h3>
+              <p>A private, unhurried appointment for the day everything matters — trial, skin prep, hair, makeup and nails, planned around you.</p>
+              <ul class="suite-tags">
+                <li>Bridal makeup</li><li>Occasion hair</li><li>Pre-wedding skin</li><li>Nails</li>
+              </ul>
+              <a class="suite-link" href="#contact" data-service="Bridal makeup">Plan your bridal appointment <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="suite-card suite-card--wide reveal reveal-delay-1">
+            <figure class="suite-media">
+              <img src="assets/ladies/tattoo.webp" alt="Floral shoulder tattoo in progress" width="1200" height="1500" loading="lazy" decoding="async">
+              <span class="suite-index">05</span>
+            </figure>
+            <div class="suite-body">
+              <span class="suite-kicker">INK STUDIO</span>
+              <h3>Tattoos &amp; Fine Line</h3>
+              <p>Small, considered pieces — fine-line, floral and custom work — created with a consultation-first approach at selected branches.</p>
+              <ul class="suite-tags">
+                <li>Fine line</li><li>Floral</li><li>Custom design</li><li>Consultation</li>
+              </ul>
+              <a class="suite-link" href="#contact" data-service="Tattoos">Enquire about ink <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <p class="ladies-note reveal">Service imagery is representative. Real client work is shown in the <a href="#gallery">gallery</a>.</p>
+
+        <div class="ladies-foot reveal">
+          <div class="ritual">
+            <div><span>01</span><h4>Consult</h4><p>A proper conversation before the first cut.</p></div>
+            <div><span>02</span><h4>Create</h4><p>Your service, at your pace, in your way.</p></div>
+            <div><span>03</span><h4>Continue</h4><p>Aftercare advice to keep the finish.</p></div>
+          </div>
+          <a class="btn btn--ghost" href="#locations">FIND YOUR NEAREST SALON <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="number">04</span>
+            <span class="kicker-rule"></span>
+            <span class="label">THE LOOKBOOK</span>
+          </div>
+          <h2 class="section-title">THE LOOKS.<br><span class="serif">THE HENRY'S HOUSE.</span></h2>
+          <p class="section-description reveal reveal-delay-1">A closer look at the cuts, spaces and small details that make each Henry's salon feel like its own.</p>
+        </div>
+
+        <div class="gallery-grid reveal reveal-delay-2">
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarberkompally_/" target="_blank" rel="noopener" aria-label="View a Henry's Barber haircut in progress">
+            <img src="assets/gallery-hyd-3.webp" alt="A stylist shaping a layered haircut at Henry's Barber" width="361" height="640" loading="lazy" decoding="async">
+            <div class="gallery-overlay">
+              <span class="gallery-category">The haircut · Kompally</span>
+              <div class="gallery-title">Craft in motion</div>
+              <span class="gallery-view">Open full image ↗</span>
+            </div>
+          </a>
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarber_hyd/" target="_blank" rel="noopener" aria-label="View a signature Henry's Barber hairstyle">
+            <img src="assets/gallery-hyd-1.webp" alt="Signature layered hairstyle at Henry's Barber Hyderabad" width="360" height="640" loading="lazy" decoding="async">
+            <div class="gallery-overlay">
+              <span class="gallery-category">Signature styling · Hyderabad</span>
+              <div class="gallery-title">The layered edit</div>
+              <span class="gallery-view">Open full image ↗</span>
+            </div>
+          </a>
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener" aria-label="View a finished hairstyle from Henry's Barber Bengaluru">
+            <img src="assets/gallery-hsr-1.webp" alt="Finished long layered hairstyle at Henry's Barber Bengaluru" width="361" height="640" loading="lazy" decoding="async">
+            <div class="gallery-overlay">
+              <span class="gallery-category">HSR Layout · Bengaluru</span>
+              <div class="gallery-title">The finished look</div>
+              <span class="gallery-view">Open full image ↗</span>
+            </div>
+          </a>
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener" aria-label="View the wash and care area at Henry's Barber HSR Layout">
+            <img src="assets/hsr-salon-detail-02.webp" alt="Green wash chairs and product shelves in Henry's Barber HSR Layout" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="gallery-overlay"><span class="gallery-category">Wash &amp; care · HSR Layout</span><div class="gallery-title">Reset, then refine</div><span class="gallery-view">See the salon ↗</span></div>
+          </a>
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener" aria-label="View the Henry's Barber identity inside HSR Layout">
+            <img src="assets/hsr-salon-detail-01.webp" alt="The Henry's Barber HB logo on a dark, textured salon wall" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="gallery-overlay"><span class="gallery-category">The house mark · HSR Layout</span><div class="gallery-title">A signature on the wall</div><span class="gallery-view">See the salon ↗</span></div>
+          </a>
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener" aria-label="View the reception and lounge at Henry's Barber HSR Layout">
+            <img src="assets/hsr-salon-detail-03.webp" alt="Reception and waiting lounge at Henry's Barber HSR Layout" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="gallery-overlay"><span class="gallery-category">The lounge · HSR Layout</span><div class="gallery-title">A slower moment</div><span class="gallery-view">See the salon ↗</span></div>
+          </a>
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener" aria-label="View the styling floor at Henry's Barber HSR Layout">
+            <img src="assets/hsr-salon-detail-04.webp" alt="Arched mirrors and styling chairs in the Henry's Barber HSR Layout salon" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="gallery-overlay"><span class="gallery-category">The studio · HSR Layout</span><div class="gallery-title">Made for the mirror</div><span class="gallery-view">See the salon ↗</span></div>
+          </a>
+          <a class="gallery-item" href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener" aria-label="View a pedicure chair at Henry's Barber HSR Layout">
+            <img src="assets/hsr-salon-detail-05.webp" alt="Green pedicure chair and basin at Henry's Barber HSR Layout" width="1280" height="720" loading="lazy" decoding="async">
+            <div class="gallery-overlay"><span class="gallery-category">The beauty floor · HSR Layout</span><div class="gallery-title">Detail in every service</div><span class="gallery-view">See the salon ↗</span></div>
+          </a>
+
+          <div class="gallery-note">
+            <span class="gallery-note-kicker">THE HOUSE RULE</span>
+            <p class="gallery-note-title">No two<br><span class="serif">looks alike.</span></p>
+            <p class="gallery-note-copy">Every finish starts with a conversation. See the latest work from each city on Instagram.</p>
+            <div class="gallery-note-links">
+              <a href="https://www.instagram.com/henrysbarber_hyd/" target="_blank" rel="noopener">Hyderabad <span>↗</span></a>
+              <a href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener">Bengaluru <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+          <img class="lbox-img" id="lbox-img" alt="">
+          <button class="lbox-close" id="lbox-close" aria-label="Close image viewer">✕</button>
+          <button class="lbox-prev" id="lbox-prev" aria-label="Previous image">‹</button>
+          <button class="lbox-next" id="lbox-next" aria-label="Next image">›</button>
+          <p class="lbox-caption" id="lbox-caption"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL VIDEO -->
+    <section class="social-video section" id="social-video">
+      <div class="container">
+        <div class="social-layout">
+          <div class="social-copy reveal">
+            <div class="section-kicker">
+              <span class="number">05</span>
+              <span class="kicker-rule"></span>
+              <span class="label">SOCIAL STORIES</span>
+            </div>
+            <h2 class="section-title">AS SEEN<br><span class="serif">ON INSTAGRAM.</span></h2>
+            <p>Two official reels from the Henry's floor — the atmosphere, the craft and the people behind the chair.</p>
+
+            <div class="social-connect">
+              <a href="https://www.instagram.com/henrysbarber_hyd/" target="_blank" rel="noopener">
+                <span>Hyderabad</span> @henrysbarber_hyd <span>↗</span>
+              </a>
+              <a href="https://www.instagram.com/henrysbarberkompally_/" target="_blank" rel="noopener">
+                <span>Kompally</span> @henrysbarberkompally_ <span>↗</span>
+              </a>
+              <a href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener">
+                <span>Bengaluru</span> @henrysbarber_hsr <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="reel-rail reveal reveal-delay-2">
+            <a class="reel-card" href="https://www.instagram.com/reel/DfwbhjzTXlj/?hl=en" target="_blank" rel="noopener" aria-label="Watch Henry's Barber promotional reel 1 on Instagram">
+              <img class="reel-poster" src="assets/branch-kompally.webp" alt="" aria-hidden="true">
+              <div class="reel-play"><span>▶</span></div>
+              <div class="reel-label">Salon Edit · Reel 01</div>
+              <div class="reel-bottom">
+                <div class="reel-caption">The Henry's energy — see the salon come alive.</div>
+                <span class="reel-link">Watch on Instagram ↗</span>
+              </div>
+            </a>
+            <a class="reel-card" href="https://www.instagram.com/reel/DeRY8WqpJXG/?hl=en" target="_blank" rel="noopener" aria-label="Watch Henry's Barber promotional reel 2 on Instagram">
+              <img class="reel-poster" src="assets/branch-hsr.webp" alt="" aria-hidden="true">
+              <div class="reel-play"><span>▶</span></div>
+              <div class="reel-label">Salon Edit · Reel 02</div>
+              <div class="reel-bottom">
+                <div class="reel-caption">Good style, good moments — from the Henry's community.</div>
+                <span class="reel-link">Watch on Instagram ↗</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MULTI-CITY JOURNEY -->
+    <section class="journey section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="number">06</span>
+            <span class="kicker-rule"></span>
+            <span class="label">OUR JOURNEY</span>
+          </div>
+          <h2 class="section-title">FROM HYDERABAD TO BENGALURU.<br><span class="serif">THE JOURNEY CONTINUES.</span></h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="journey-route reveal reveal-delay-2">
+            <div class="route-head">
+              <span>THE ROUTE</span>
+              <span>3 + 1 SALONS</span>
+            </div>
+            <div class="route-body">
+              <div class="route-city">
+                <span class="route-dot"></span>
+                <div>
+                  <strong>Hyderabad</strong>
+                  <small>17.49° N · Hafeezpet · Kompally · Gajularamaram</small>
+                </div>
+              </div>
+              <div class="route-path"><span>618 KM</span></div>
+              <div class="route-city route-city--lime">
+                <span class="route-dot"></span>
+                <div>
+                  <strong>Bengaluru</strong>
+                  <small>12.91° N · HSR Layout</small>
+                </div>
+              </div>
+            </div>
+            <div class="route-foot">FOUR DESTINATIONS. ONE BRAND.</div>
+          </div>
+
+          <div class="journey-story reveal reveal-delay-3">
+            <p class="small-label">FROM HYDERABAD TO BENGALURU</p>
+            <h3>A presence built on ambition and style.</h3>
+            <p>Dreaming big, achieving bigger. Henry's Barber continues to grow across cities, bringing its grooming and beauty experience to an expanding community.</p>
+            <p>A journey built around ambition, style and the confidence to grow — four destinations across two cities, each one a space to reset, refine and reinvent.</p>
+            <div class="journey-cities">
+              <p><strong>Hyderabad</strong> Hafeezpet · Kompally · Gajularamaram</p>
+              <p><strong>Bengaluru</strong> HSR Layout</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANCH LOCATOR -->
+    <section class="locations section" id="locations">
+      <div class="container">
+        <div class="section-header locator-head reveal">
+          <div class="locator-head-copy">
+            <div class="section-kicker">
+              <span class="number">07</span>
+              <span class="kicker-rule"></span>
+              <span class="label">FIND YOUR HENRY'S</span>
+            </div>
+            <h2 class="section-title">FIND YOUR<br><span class="serif">NEAREST HENRY'S.</span></h2>
+          </div>
+          <div class="locator-head-aside">
+            <p>Four salons across two cities. Explore the map, check opening hours and get directions in one tap.</p>
+            <a class="btn--ghost locator-near" href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Unisex%20Salon%20near%20me" target="_blank" rel="noopener">Find salons near me <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="locator-filters reveal reveal-delay-2" role="group" aria-label="Filter salons by city">
+          <button class="filter-chip is-active" data-city="all" aria-pressed="true">All Locations <span>04</span></button>
+          <button class="filter-chip" data-city="hyderabad" aria-pressed="false">Hyderabad <span>03</span></button>
+          <button class="filter-chip" data-city="bengaluru" aria-pressed="false">Bengaluru <span>01</span></button>
+        </div>
+
+        <div class="locations-grid" id="locations-grid">
+          <!-- Hafeezpet -->
+          <article class="location-card reveal reveal-delay-3" data-city="hyderabad">
+            <div class="location-header">
+              <span class="location-city">Hyderabad · 01</span>
+              <span class="location-rating"><span class="stars">★★★★☆</span><b>4.5</b><small>447</small></span>
+            </div>
+            <h3>Hafeezpet</h3>
+            <p class="location-address">Venkata Ramana Colony, Hafeezpet, Hyderabad, Telangana 500085.</p>
+            <figure class="location-map">
+              <iframe src="https://maps.google.com/maps?q=Henry%27s%20Barber%20Venkata%20Ramana%20Colony%20Hafeezpet%20Hyderabad&amp;z=16&amp;output=embed" title="Google map for Henry's Barber Hafeezpet" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <figcaption><span>HAFEEZPET</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Venkata%20Ramana%20Colony%20Hafeezpet%20Hyderabad" target="_blank" rel="noopener">Open in Google Maps ↗</a></figcaption>
+            </figure>
+            <div class="location-details">
+              <div class="location-detail">
+                <span class="contact-label">Hours</span>
+                <b>8 AM – 10 PM</b>
+                <small>Open daily</small>
+              </div>
+              <div class="location-detail">
+                <span class="contact-label">Call</span>
+                <a class="tel" href="tel:+918977659444">+91 89776 59444</a>
+                <small>Unisex salon</small>
+              </div>
+            </div>
+            <div class="location-actions">
+              <a class="location-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Venkata%20Ramana%20Colony%20Hafeezpet%20Hyderabad" target="_blank" rel="noopener">Directions <span>↗</span></a>
+              <a class="location-instagram" href="https://www.instagram.com/henrysbarber_hyd/" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+            </div>
+          </article>
+
+          <!-- Kompally -->
+          <article class="location-card reveal reveal-delay-4" data-city="hyderabad">
+            <div class="location-header">
+              <span class="location-city">Hyderabad · 02</span>
+              <span class="location-rating"><span class="stars">★★★★☆</span><b>4.4</b><small>68</small></span>
+            </div>
+            <h3>Kompally</h3>
+            <p class="location-address">Ground Floor, Shop 2, HT Road, Pedda Bashirabad, Meenakshi Estate, Kompally, Hyderabad, Telangana 500067.</p>
+            <figure class="location-map">
+              <iframe src="https://maps.google.com/maps?q=Henry%27s%20Barber%20Kompally%20HT%20Road%20Hyderabad&amp;z=16&amp;output=embed" title="Google map for Henry's Barber Kompally" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <figcaption><span>KOMPALLY</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Kompally%20Hyderabad" target="_blank" rel="noopener">Open in Google Maps ↗</a></figcaption>
+            </figure>
+            <div class="location-details">
+              <div class="location-detail">
+                <span class="contact-label">Hours</span>
+                <b>8 AM – 10 PM</b>
+                <small>Open daily</small>
+              </div>
+              <div class="location-detail">
+                <span class="contact-label">Contact</span>
+                <b>Via Instagram</b>
+                <small>Phone not published</small>
+              </div>
+            </div>
+            <div class="location-actions">
+              <a class="location-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Kompally%20Hyderabad" target="_blank" rel="noopener">Directions <span>↗</span></a>
+              <a class="location-instagram" href="https://www.instagram.com/henrysbarberkompally_/" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+            </div>
+          </article>
+
+          <!-- Gajularamaram -->
+          <article class="location-card reveal reveal-delay-5" data-city="hyderabad">
+            <div class="location-header">
+              <span class="location-city">Hyderabad · 03</span>
+              <span class="location-rating location-rating--new">New listing</span>
+            </div>
+            <h3>Gajularamaram</h3>
+            <p class="location-address">Mallareddy Nagar Colony, Opposite Apollo Pharmacy, Prakasham Panthulu Nagar, Gajularamaram, Hyderabad, Telangana 500117.</p>
+            <figure class="location-map">
+              <iframe src="https://maps.google.com/maps?q=Henry%27s%20Barber%20Gajularamaram%20Hyderabad&amp;z=16&amp;output=embed" title="Google map for Henry's Barber Gajularamaram" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <figcaption><span>GAJULARAMARAM</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Gajularamaram%20Hyderabad" target="_blank" rel="noopener">Open in Google Maps ↗</a></figcaption>
+            </figure>
+            <div class="location-details">
+              <div class="location-detail">
+                <span class="contact-label">Hours</span>
+                <b>24-hour listing</b>
+                <small>Please verify before visiting</small>
+              </div>
+              <div class="location-detail">
+                <span class="contact-label">Contact</span>
+                <b>Via Instagram</b>
+                <small>Phone not published</small>
+              </div>
+            </div>
+            <div class="location-actions">
+              <a class="location-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Gajularamaram%20Hyderabad" target="_blank" rel="noopener">Directions <span>↗</span></a>
+              <a class="location-instagram" href="https://www.instagram.com/henrysbarber_hyd/" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+            </div>
+          </article>
+
+          <!-- HSR Layout -->
+          <article class="location-card reveal reveal-delay-6" data-city="bengaluru">
+            <div class="location-header">
+              <span class="location-city">Bengaluru · 01</span>
+              <span class="location-rating"><span class="stars">★★★★★</span><b>4.7</b><small>231</small></span>
+            </div>
+            <h3>HSR Layout</h3>
+            <p class="location-address">GMCC Group, 1st Floor, L-371, 5th Main Road, Sector 6, HSR Layout, Bengaluru, Karnataka 560102.</p>
+            <figure class="location-map">
+              <iframe src="https://maps.google.com/maps?q=Henry%27s%20Barber%20Unisex%20Salon%20GMCC%20Group%20HSR%20Layout%20Bengaluru&amp;z=16&amp;output=embed" title="Google map for Henry's Barber HSR Layout" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <figcaption><span>HSR LAYOUT</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Unisex%20Salon%20HSR%20Layout%20Bengaluru" target="_blank" rel="noopener">Open in Google Maps ↗</a></figcaption>
+            </figure>
+            <div class="location-details">
+              <div class="location-detail">
+                <span class="contact-label">Hours</span>
+                <b>10 AM – 10 PM</b>
+                <small>Open daily</small>
+              </div>
+              <div class="location-detail">
+                <span class="contact-label">Call</span>
+                <a class="tel" href="tel:+919951355455">+91 99513 55455</a>
+                <small>Unisex salon</small>
+              </div>
+            </div>
+            <div class="location-actions">
+              <a class="location-directions" href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Unisex%20Salon%20HSR%20Layout%20Bengaluru" target="_blank" rel="noopener">Directions <span>↗</span></a>
+              <a class="location-instagram" href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <p class="locator-note reveal reveal-delay-7">All branch details supplied by the business. Please verify each address, telephone number and opening hours against its Google Business Profile before visiting.</p>
+      </div>
+    </section>
+
+    <!-- TRUST -->
+    <section class="trust section" id="trust">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="number">08</span>
+            <span class="kicker-rule"></span>
+            <span class="label">TRUSTED BY THE COMMUNITY</span>
+          </div>
+          <h2 class="section-title">REAL RATINGS.<br><span class="serif">REAL COMMUNITY.</span></h2>
+          <p class="reveal reveal-delay-1">Google ratings for every rated Henry's Barber branch, at a glance. Read the latest reviews and share your own experience.</p>
+        </div>
+
+        <div class="trust-bar reveal reveal-delay-2">
+          <div><b>746</b><span>Google reviews</span></div>
+          <div><b>4.5</b><span>Average rating</span></div>
+          <div><b>03</b><span>Rated branches</span></div>
+        </div>
+
+        <div class="trust-grid reveal reveal-delay-3">
+          <article class="review-card">
+            <div class="review-header">
+              <span class="review-author">Hafeezpet · Hyderabad</span>
+              <span class="review-stars" aria-label="4.5 out of 5 stars">★★★★☆</span>
+            </div>
+            <div class="review-score">4.5<span>/5</span></div>
+            <p class="review-body">Based on 447 Google reviews.</p>
+            <div class="review-source"><a href="https://www.google.com/maps/search/?api=1&query=Henry's%20Barber%20Hafeezpet%20Hyderabad" target="_blank" rel="noopener">Read reviews on Google ↗</a></div>
+          </article>
+          <article class="review-card">
+            <div class="review-header">
+              <span class="review-author">Kompally · Hyderabad</span>
+              <span class="review-stars" aria-label="4.4 out of 5 stars">★★★★☆</span>
+            </div>
+            <div class="review-score">4.4<span>/5</span></div>
+            <p class="review-body">Based on 68 Google reviews.</p>
+            <div class="review-source"><a href="https://www.google.com/maps/search/?api=1&query=Henry's%20Barber%20Kompally%20Hyderabad" target="_blank" rel="noopener">Read reviews on Google ↗</a></div>
+          </article>
+          <article class="review-card">
+            <div class="review-header">
+              <span class="review-author">HSR Layout · Bengaluru</span>
+              <span class="review-stars" aria-label="4.7 out of 5 stars">★★★★★</span>
+            </div>
+            <div class="review-score">4.7<span>/5</span></div>
+            <p class="review-body">Based on 231 Google reviews.</p>
+            <div class="review-source"><a href="https://www.google.com/maps/search/?api=1&query=Henry's%20Barber%20HSR%20Layout%20Bengaluru" target="_blank" rel="noopener">Read reviews on Google ↗</a></div>
+          </article>
+        </div>
+
+        <div class="trust-cta reveal reveal-delay-3">
+          <a class="btn btn--accent" href="#locations">FIND YOUR NEAREST SALON <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & APPOINTMENT -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <div class="section-kicker">
+              <span class="number">09</span>
+              <span class="kicker-rule"></span>
+              <span class="label">CONTACT</span>
+            </div>
+            <h2>YOUR NEXT LOOK STARTS HERE.</h2>
+            <p>Find your nearest Henry's Barber and discover the difference that professional grooming makes.</p>
+
+            <div class="contact-quick reveal reveal-delay-1">
+              <div class="contact-item">
+                <span class="icon">01</span>
+                <div>
+                  <h4>Visit a branch</h4>
+                  <p>Four salons across Hyderabad and Bengaluru.</p>
+                  <a href="#locations">View locations &amp; maps <span>↗</span></a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="icon">02</span>
+                <div>
+                  <h4>Call us</h4>
+                  <p>Hafeezpet <a href="tel:+918977659444">+91 89776 59444</a></p>
+                  <p>HSR Layout <a href="tel:+919951355455">+91 99513 55455</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="icon">03</span>
+                <div>
+                  <h4>Get directions</h4>
+                  <p>Open any branch directly in Google Maps.</p>
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=Henry%27s%20Barber%20Unisex%20Salon%20near%20me" target="_blank" rel="noopener">Find your nearest salon <span>↗</span></a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="icon">04</span>
+                <div>
+                  <h4>Follow us</h4>
+                  <p>Latest offers and salon moments.</p>
+                  <a href="https://www.instagram.com/henrysbarber_hyd/" target="_blank" rel="noopener">Instagram · Hyderabad <span>↗</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="appointment-form reveal reveal-delay-2">
+            <div class="form-head">
+              <div>
+                <span class="small-label">APPOINTMENTS</span>
+                <h3>Request a visit</h3>
+              </div>
+              <span class="form-badge">Confirmation via WhatsApp</span>
+            </div>
+            <form id="appointment-form">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="city">City</label>
+                  <select id="city" name="city" required>
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="Bengaluru">Bengaluru</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="branch">Branch</label>
+                  <select id="branch" name="branch" required></select>
+                </div>
+
+                <div class="field field--full">
+                  <label for="service">Service interest</label>
+                  <select id="service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <optgroup label="Hair">
+                      <option value="Haircuts &amp; fades">Haircuts &amp; fades</option>
+                      <option value="Beard trims &amp; shaping">Beard trims &amp; shaping</option>
+                      <option value="Hair colouring">Hair colouring</option>
+                      <option value="Hair spa &amp; treatments">Hair spa &amp; treatments</option>
+                    </optgroup>
+                    <optgroup label="Ladies' beauty">
+                      <option value="Skin &amp; facial care">Skin &amp; facial care</option>
+                      <option value="Nail services">Nail services</option>
+                      <option value="Bridal makeup">Bridal makeup</option>
+                    </optgroup>
+                    <optgroup label="Ink">
+                      <option value="Tattoos">Tattoos</option>
+                    </optgroup>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="name">Your name</label>
+                  <input type="text" id="name" name="name" placeholder="Full name" required>
+                </div>
+
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+91 9xxxx xxx xxx" required>
+                </div>
+
+                <div class="field field--full">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="field">
+                  <label for="date">Preferred date</label>
+                  <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="field">
+                  <label for="time">Preferred time</label>
+                  <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="field field--full">
+                  <label for="message">Message <span class="optional">optional</span></label>
+                  <textarea id="message" name="message" placeholder="Anything we should know before your visit?"></textarea>
+                </div>
+              </div>
+
+              <p class="form-hint">No payment is taken here. We'll open WhatsApp for your chosen branch so you can confirm the final timing directly with the salon.</p>
+
+              <button type="submit" class="btn btn--accent">Send enquiry <span>↗</span></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta section" id="final-cta">
+      <div class="final-glow"></div>
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="number">10</span>
+            <span class="kicker-rule"></span>
+            <span class="label">READY</span>
+          </div>
+          <h2 class="section-title reveal reveal-delay-1">Ready for your<br><span class="serif">signature look?</span></h2>
+          <p class="reveal reveal-delay-2">Book your visit at your nearest Henry's Barber.</p>
+          <a class="btn reveal reveal-delay-3" href="#contact">FIND YOUR NEAREST SALON <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo-white-trim.webp" alt="Henry's Barber — Unisex Salon">
+          <p>YOUR STYLE. YOUR ATTITUDE. YOUR IDENTITY.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#experience">The experience</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#locations">Locations</a>
+        </div>
+        <div class="footer-col">
+          <h4>Find us</h4>
+          <a href="#locations">Hyderabad</a>
+          <a href="#locations">Bengaluru</a>
+          <a href="#locations">All locations</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+918977659444">Hafeezpet +91 89776 59444</a>
+          <a href="tel:+919951355455">HSR +91 99513 55455</a>
+          <a href="#contact">Appointment enquiry</a>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <a href="https://www.instagram.com/henrysbarber_hyd/" target="_blank" rel="noopener">Instagram · Hyderabad ↗</a>
+          <a href="https://www.instagram.com/henrysbarberkompally_/" target="_blank" rel="noopener">Instagram · Kompally ↗</a>
+          <a href="https://www.instagram.com/henrysbarber_hsr/" target="_blank" rel="noopener">Instagram · Bengaluru ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Henry's Barber. All rights reserved.</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile persistent visit bar -->
+  <div class="mobile-visit-bar">
+    <span>Your next look starts here.</span>
+    <a href="#locations">Find a salon <span>↗</span></a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
