@@ -2741,9 +2741,10 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
 .founder-portrait { min-height: 570px; background: linear-gradient(155deg,#D7C7B0,#B9A285 72%,#847765); display: grid; place-items: center; position: relative; overflow: hidden; }
 .founder-portrait::before,.founder-portrait::after { content:""; position:absolute; border:1px solid rgba(255,255,255,.42); inset:1.4rem; }
 .founder-portrait::after { inset:2rem; border-color:rgba(58,52,44,.2); }
-.founder-photo-placeholder { position:relative; z-index:1; width:80%; height:84%; border:1px solid rgba(255,255,255,.38); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fffaf0; text-align:center; background:radial-gradient(ellipse at 50% 38%,rgba(255,255,255,.18),transparent 50%); }
-.founder-monogram { font:500 clamp(7rem,15vw,13rem)/.9 var(--font-serif); letter-spacing:-.08em; }
-.founder-photo-note { margin-top:1.3rem; font:600 .62rem/1.8 var(--font-body); letter-spacing:.22em; }
+.founder-photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 42%; }
+.founder-photo-note { position:absolute; z-index:1; left:3rem; right:3rem; bottom:3rem; display:flex; flex-direction:column; gap:.45rem; color:#fffaf0; text-shadow:0 2px 16px rgba(0,0,0,.7); }
+.founder-photo-note span:first-child { font:600 .72rem/1.4 var(--font-body); letter-spacing:.22em; }
+.founder-photo-note span:last-child { font:500 .58rem/1.5 var(--font-body); letter-spacing:.16em; opacity:.9; }
 @media(max-width:800px) { .founder-grid { grid-template-columns:1fr; gap:2.5rem; } .founder-portrait { min-height:480px; order:-1; } }
 @media(max-width:520px) { .founder-portrait { min-height:390px; } .founder-instagram { flex-wrap:wrap; } }
 
