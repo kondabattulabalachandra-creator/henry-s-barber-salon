@@ -1744,22 +1744,22 @@ h4 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
 
 /* ---------- Trust ---------- */
 .trust {
-  background: var(--fg);
-  color: var(--bg);
+  background: var(--bg-surface);
+  color: var(--fg);
 }
-.trust .section-kicker .number { color: var(--bg); opacity: 0.5; }
-.trust .section-kicker .label { color: var(--bg); opacity: 0.62; }
-.trust .kicker-rule { background: color-mix(in srgb, var(--bg) 26%, transparent); }
+.trust .section-kicker .number { color: var(--fg-soft); }
+.trust .section-kicker .label { color: var(--fg-soft); }
+.trust .kicker-rule { background: var(--line-soft); }
 .trust h2,
-.trust .section-title { color: var(--bg); }
-.trust p { color: color-mix(in srgb, var(--bg) 76%, transparent); }
-.trust .section-description { color: color-mix(in srgb, var(--bg) 76%, transparent); }
+.trust .section-title { color: var(--fg); }
+.trust p,
+.trust .section-description { color: var(--fg-soft); }
 
 .trust-bar {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid color-mix(in srgb, var(--bg) 22%, transparent);
-  border-bottom: 1px solid color-mix(in srgb, var(--bg) 22%, transparent);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   margin-bottom: 2rem;
 }
 .trust-bar > div {
@@ -1767,7 +1767,7 @@ h4 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
   align-items: baseline;
   gap: 0.65rem;
   padding: 1rem 1.25rem;
-  border-right: 1px solid color-mix(in srgb, var(--bg) 18%, transparent);
+  border-right: 1px solid var(--line);
 }
 .trust-bar > div:last-child { border-right: 0; }
 .trust-bar b {
@@ -1775,7 +1775,7 @@ h4 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
   font-size: 2rem;
   font-weight: 600;
   line-height: 1;
-  color: var(--bg);
+  color: var(--fg);
 }
 .trust-bar span {
   font-family: var(--font-heading);
@@ -1783,7 +1783,7 @@ h4 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--bg) 62%, transparent);
+  color: var(--mute);
 }
 
 .trust-grid {
@@ -1792,8 +1792,8 @@ h4 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
   gap: 1rem;
 }
 .review-card {
-  border: 1px solid color-mix(in srgb, var(--bg) 20%, transparent);
-  background: color-mix(in srgb, var(--bg) 4%, transparent);
+  border: 1px solid var(--line);
+  background: var(--bg);
   padding: 1.75rem;
   display: flex;
   flex-direction: column;
@@ -1810,61 +1810,60 @@ h4 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
   font-size: 0.62rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--bg);
+  color: var(--fg);
 }
 .review-stars {
   font-size: 0.8rem;
   letter-spacing: 2px;
-  color: var(--bg);
-  opacity: 0.78;
+  color: var(--fg);
 }
 .review-score {
   font-family: var(--font-serif);
   font-size: 3.4rem;
   font-weight: 600;
   line-height: 1;
-  color: var(--bg);
+  color: var(--fg);
   margin: 1.3rem 0 0.5rem;
 }
 .review-score span {
   font-family: var(--font-heading);
   font-size: 0.78rem;
   font-weight: 600;
-  color: color-mix(in srgb, var(--bg) 55%, transparent);
+  color: var(--fg-soft);
   margin-left: 3px;
 }
 .review-body {
   font-size: 0.82rem;
   line-height: 1.6;
-  color: color-mix(in srgb, var(--bg) 72%, transparent);
+  color: var(--fg-soft);
   font-style: normal;
 }
 .review-source {
   margin-top: auto;
   padding-top: 1rem;
-  border-top: 1px solid color-mix(in srgb, var(--bg) 18%, transparent);
+  border-top: 1px solid var(--line);
   font-family: var(--font-heading);
   font-size: 0.56rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--bg) 62%, transparent);
+  color: var(--mute);
 }
 .review-source a {
-  color: var(--bg);
+  color: var(--fg);
   text-decoration: none;
-  border-bottom: 1px solid color-mix(in srgb, var(--bg) 35%, transparent);
+  border-bottom: 1px solid var(--line-soft);
   padding-bottom: 2px;
 }
-.review-source a:hover { color: var(--bg); border-bottom-color: var(--bg); }
+.review-source a:hover { color: var(--fg-soft); border-bottom-color: currentColor; }
 
 .trust-cta { margin-top: 2.5rem; text-align: left; }
 .trust-cta .btn {
-  border-color: var(--bg);
-  color: var(--bg);
+  border-color: var(--accent);
+  color: #11110f;
 }
-.trust-cta .btn::after { background: var(--bg); }
-.trust-cta .btn:hover { color: var(--fg); border-color: var(--bg); }
+.trust-cta .btn::after { background: #11110f; }
+.trust-cta .btn:hover { color: var(--accent); border-color: #11110f; }
 
 /* ---------- Contact & Appointment ---------- */
 .contact {
@@ -2443,12 +2442,12 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
 .trust { background: var(--bg-surface); }
 .trust-bar { background: var(--bg); border-color: var(--line); }
 .trust-bar > div { border-color: var(--line); }
-.trust-bar b, .review-stars { color: var(--accent); }
+.trust-bar b, .review-stars { color: var(--fg); }
 .trust-grid { gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .review-card { border: 0; background: var(--bg); }
 .review-score { font-family: var(--font-heading); font-size: 4rem; }
 .review-score span { font-family: var(--font-serif); }
-.review-source a { color: var(--accent); }
+.review-source a { color: var(--fg); }
 .contact { background: var(--bg); }
 .contact-copy h2 { max-width: 10ch; }
 .contact-item { border-color: var(--line); }
