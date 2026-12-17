@@ -3076,7 +3076,7 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   overflow-wrap: anywhere;
   transition: border-color .2s, background .2s, color .2s, transform .2s;
 }
-.footer-social-button > span {
+.footer-social-button > .footer-social-icon {
   display: grid;
   width: 1.35rem;
   height: 1.35rem;
@@ -3103,7 +3103,7 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   .footer-col a.footer-social-button { width: 100%; }
 }
 
-.footer-social-button > span svg {
+.footer-social-button > .footer-social-icon svg {
   display: block;
   width: 17px;
   height: 17px;
@@ -3162,8 +3162,8 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   color: #d8d2c5;
   font-size: .53rem;
 }
-.footer-social-button > span { width: 1.15rem; height: 1.15rem; flex-basis: 1.15rem; border-color: rgba(221, 199, 161, .65); }
-.footer-social-button > span svg { width: 14px; height: 14px; }
+.footer-social-button > .footer-social-icon { width: 1.15rem; height: 1.15rem; flex-basis: 1.15rem; border-color: rgba(221, 199, 161, .65); }
+.footer-social-button > .footer-social-icon svg { width: 14px; height: 14px; }
 .footer-col .footer-social-links a.footer-social-button:hover { padding-left: .48rem; border-color: var(--accent); color: var(--accent); }
 .footer-bottom { gap: .75rem; padding-top: .9rem; font-size: .53rem; letter-spacing: .14em; }
 @media (max-width: 1000px) {
@@ -3179,4 +3179,12 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   .footer-connect .footer-social-links { gap: .45rem; }
   .footer-col a { font-size: .72rem; }
   .footer-bottom { align-items: flex-start; flex-direction: column; padding-top: .8rem; }
+}
+
+.footer-connect > a.footer-email-button { box-sizing: border-box; min-height: 56px; justify-content: flex-start; }
+.footer-connect > a.footer-email-button .footer-button-copy { flex: 1 1 auto; min-width: 0; }
+.footer-connect > a.footer-email-button .footer-button-copy strong { white-space: nowrap; overflow-wrap: normal; }
+.footer-connect > a.footer-email-button > b { flex: 0 0 auto; }
+@media (max-width: 520px) {
+  .footer-connect > a.footer-email-button .footer-button-copy strong { white-space: normal; }
 }
