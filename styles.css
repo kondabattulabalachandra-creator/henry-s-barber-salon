@@ -3201,3 +3201,26 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   .footer-col--contact > a { min-height: 36px; padding-block: .45rem; }
   .footer-connect .footer-social-links { align-items: center; }
 }
+
+/* Keep the email action horizontal and give its envelope icon no circular frame. */
+.footer-connect > a.footer-email-button {
+  flex-direction: row;
+  writing-mode: horizontal-tb;
+  white-space: nowrap;
+}
+.footer-connect > a.footer-email-button > .footer-social-icon {
+  width: 1.2rem;
+  height: 1.2rem;
+  flex-basis: 1.2rem;
+  border: 0;
+  border-radius: 0;
+}
+.footer-connect > a.footer-email-button .footer-button-copy {
+  flex: 0 1 auto;
+  flex-direction: row;
+  white-space: nowrap;
+}
+.footer-connect > a.footer-email-button .footer-button-copy strong { white-space: nowrap; }
+@media (max-width: 520px) {
+  .footer-connect > a.footer-email-button .footer-button-copy strong { white-space: nowrap; }
+}
