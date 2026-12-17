@@ -497,17 +497,21 @@
 
   /* ---------- Mobile visit bar show after scroll ---------- */
   if (mobileVisitBar) {
-    window.addEventListener(
-      "scroll",
-      () => {
-        if (window.scrollY > 400) {
-          mobileVisitBar.classList.add("is-visible");
-        } else {
-          mobileVisitBar.classList.remove("is-visible");
-        }
-      },
-      { passive: true }
-    );
+    const trustSection = document.querySelector(".trust");
+
+    const updateMobileVisitBar = () => {
+      const trustBounds = trustSection && trustSection.getBoundingClientRect();
+      const trustSectionVisible = trustBounds
+        && trustBounds.bottom > 0
+        && trustBounds.top < window.innerHeight;
+      mobileVisitBar.classList.toggle(
+        "is-visible",
+        window.scrollY > 400 && !trustSectionVisible
+      );
+    };
+
+    window.addEventListener("scroll", updateMobileVisitBar, { passive: true });
+    updateMobileVisitBar();
   }
 
   /* ---------- Smooth scroll for anchor links ---------- */
