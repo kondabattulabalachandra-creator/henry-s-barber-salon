@@ -2865,3 +2865,31 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   .franchise-contact .btn { width: 100%; justify-content: center; padding-inline: .8rem; }
   .franchise-more { margin-top: 1rem; }
 }
+
+
+/* Unisex service-story pair */
+.vision-unisex { margin-top: clamp(3rem, 6vw, 6rem); }
+.vision-unisex-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; margin-bottom: 1.25rem; padding-bottom: 1.15rem; border-bottom: 1px solid var(--line); }
+.vision-unisex-heading .small-label { color: var(--accent); font-size: .55rem; }
+.vision-unisex-heading h3 { margin: .6rem 0 0; font-size: clamp(2.4rem, 5.5vw, 5rem); line-height: .88; }
+.vision-unisex-heading h3 .serif { color: var(--accent); }
+.vision-unisex-heading > p { max-width: 36ch; margin: 0 0 .15rem; color: var(--fg-soft); font-size: .95rem; line-height: 1.75; }
+.vision-style-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.75rem, 1.5vw, 1.25rem); }
+.vision-style-card { position: relative; overflow: hidden; isolation: isolate; aspect-ratio: 1.7 / 1; margin: 0; background: var(--bg-elevated); }
+.vision-style-card::after { content: ""; position: absolute; z-index: 0; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgba(9,9,8,.78), transparent 58%); }
+.vision-style-card img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; filter: saturate(.82); transition: transform .8s var(--ease-out), filter .5s; }
+.vision-style-card:hover img { transform: scale(1.035); filter: saturate(1); }
+.vision-style-card figcaption { position: absolute; z-index: 1; right: 1.25rem; bottom: 1.15rem; left: 1.25rem; display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; color: #fffaf0; }
+.vision-style-card figcaption span { color: #e3c99f; font: 700 .52rem/1.5 "DM Sans", sans-serif; letter-spacing: .18em; }
+.vision-style-card figcaption b { font: 500 clamp(1.5rem, 2.8vw, 2.5rem)/.98 var(--font-serif); }
+.vision-unisex > .franchise-more { display: inline-block; margin-top: 1.1rem; }
+@media (max-width: 900px) {
+  .vision-unisex-heading { align-items: flex-start; flex-direction: column; gap: .8rem; }
+}
+@media (max-width: 600px) {
+  .vision-style-grid { grid-template-columns: 1fr; gap: .75rem; }
+  .vision-style-card { aspect-ratio: 1.4 / 1; }
+  .vision-style-card figcaption { right: .9rem; bottom: .85rem; left: .9rem; }
+  .vision-unisex-heading h3 { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+  .vision-unisex-heading > p { font-size: .9rem; }
+}
