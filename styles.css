@@ -3102,3 +3102,15 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   .footer-grid { gap: 1.1rem; padding-top: 1.1rem; margin-bottom: 1rem; }
   .footer-col a.footer-social-button { width: 100%; }
 }
+
+.footer-social-button > span svg {
+  display: block;
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.footer-social-button > span svg .instagram-dot { fill: currentColor; stroke: none; }
