@@ -1,6 +1,6 @@
 /* ==========================================================================
    HENRY'S BARBER — Cinematic Interaction Script
-   Dual theme toggle, preloader, mobile nav, scroll reveals,
+   Dual theme toggle, mobile nav, scroll reveals,
    location filters, gallery lightbox, WhatsApp appointment flow.
    ========================================================================== */
 
@@ -10,7 +10,6 @@
   /* ---------- Elements ---------- */
   const html = document.documentElement;
   const header = document.querySelector(".site-header");
-  const preloader = document.getElementById("preloader");
   const themeToggle = document.getElementById("theme-toggle");
   const menuToggle = document.getElementById("menu-toggle");
   const mobilePanel = document.getElementById("mobile-nav");
@@ -100,28 +99,6 @@
     },
     { passive: true }
   );
-
-  /* ---------- Preloader ---------- */
-  function hidePreloader() {
-    if (!preloader || preloader.classList.contains("done")) return;
-    preloader.classList.add("done");
-    document.body.style.overflow = "";
-    setTimeout(() => {
-      if (preloader && preloader.parentNode) {
-        preloader.parentNode.removeChild(preloader);
-      }
-    }, 700);
-  }
-
-  // Hide as soon as the page is parsed; the CSS animation is a safety net
-  // that removes the preloader even if this script ever fails.
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", () => setTimeout(hidePreloader, 450));
-  } else {
-    setTimeout(hidePreloader, 450);
-  }
-  window.addEventListener("load", () => setTimeout(hidePreloader, 250));
-  setTimeout(hidePreloader, 2000);
 
   /* ---------- Mobile navigation ---------- */
   if (menuToggle && mobilePanel) {
