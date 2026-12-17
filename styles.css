@@ -3067,3 +3067,27 @@ h2, .section-title { font-size: clamp(2.5rem, 6.2vw, 6.3rem); line-height: .94; 
   .services-menu-link-label strong { font-size: .66rem; letter-spacing: .08em; }
   .services-menu-link-arrow { width: 34px; height: 34px; flex-basis: 34px; }
 }
+
+
+/* At-a-glance salon infographic */
+.intro-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 1.5rem 0 1.75rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.intro-highlights > div {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  padding: .9rem .65rem .9rem 0;
+}
+.intro-highlights > div + div { padding-left: .8rem; border-left: 1px solid var(--line); }
+.intro-highlights strong { color: var(--accent); font: 500 clamp(1.65rem, 3vw, 2.5rem)/1 var(--font-serif); }
+.intro-highlights span { color: var(--mute); font: 700 .48rem/1.4 "DM Sans", sans-serif; letter-spacing: .13em; }
+@media (max-width: 520px) {
+  .intro-highlights > div { padding-block: .7rem; }
+  .intro-highlights > div + div { padding-left: .55rem; }
+  .intro-highlights span { font-size: .43rem; letter-spacing: .08em; }
+}
